@@ -43,7 +43,7 @@ If a GET URL is defined, the script fetches and prints the latest message. If no
 
 ## Planned future enhancement
 
-A future version of this project may add an AI/LLM workflow that reads incoming message content, extracts relevant keywords, accesses retrieval-augmented data sources (RAGs), and generates SQL queries based on the identified keywords and post th created query bacl on Teams channel as a comment to the post.
+A future version of this project may add an AI/LLM workflow that reads incoming message content, extracts relevant keywords, accesses retrieval-augmented data sources (RAGs), and generates SQL queries based on the identified keywords and post the created query back on Teams channel as a comment to the post.
 
 This enhancement is intended for later implementation and is not part of the current webhook and Power Automate validation functionality.
 
