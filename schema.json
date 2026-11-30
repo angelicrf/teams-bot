@@ -1,0 +1,11 @@
+{
+  "$schema": "http://adaptivecards.io",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "here is the sql query creared"
+    }
+  ]
+}
